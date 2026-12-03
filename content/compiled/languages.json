@@ -1247,6 +1247,21 @@
     "ace_mode": "text",
     "language_id": 46
   },
+  "CLLE": {
+    "type": "programming",
+    "ace_mode": "text",
+    "color": "#00C0C0",
+    "aliases": [
+      "control language",
+      "ile cl"
+    ],
+    "extensions": [
+      ".clle",
+      ".clp"
+    ],
+    "tm_scope": "source.cl",
+    "language_id": 128466777
+  },
   "CMake": {
     "type": "programming",
     "color": "#DA3434",
@@ -10864,7 +10879,7 @@
   "Vim9 Script": {
     "type": "programming",
     "color": "#007030",
-    "tm_scope": "source.vim",
+    "tm_scope": "source.vim9",
     "aliases": [
       "vim9",
       "vim9script"
